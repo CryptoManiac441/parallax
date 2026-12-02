@@ -1,0 +1,6 @@
+{
+  "name": "Parallax",
+  "description": "Universal public-ledger intelligence — derive multi-chain keys in-tab, inspect Stellar authority and asset registries, and build, sign, and submit XDR transactions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
